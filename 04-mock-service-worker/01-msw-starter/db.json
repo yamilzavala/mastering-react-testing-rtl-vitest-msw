@@ -1,0 +1,19 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "node ts course",
+      "likes": 9
+    },
+    {
+      "id": "4aff",
+      "title": "new post",
+      "likes": 5
+    },
+    {
+      "id": "aeaf",
+      "title": "fsfdsf",
+      "likes": 1
+    }
+  ]
+}
